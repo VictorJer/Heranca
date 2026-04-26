@@ -1,0 +1,11 @@
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\bin\Debug\net10.0\ClassesHeranca.deps.json
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\bin\Debug\net10.0\ClassesHeranca.dll
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\bin\Debug\net10.0\ClassesHeranca.pdb
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\obj\Debug\net10.0\ClassesHeranca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\obj\Debug\net10.0\ClassesHeranca.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\obj\Debug\net10.0\ClassesHeranca.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\obj\Debug\net10.0\ClassesHeranca.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\obj\Debug\net10.0\ClassesHeranca.dll
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\obj\Debug\net10.0\refint\ClassesHeranca.dll
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\obj\Debug\net10.0\ClassesHeranca.pdb
+C:\Users\victo\OneDrive\Documentos\Heranca\ClassesHeranca\obj\Debug\net10.0\ref\ClassesHeranca.dll

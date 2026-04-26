@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="aplicaçãoHeranca/AplicacaoHeranca.csproj" />
+  <Project Path="ClassesHeranca/ClassesHeranca.csproj" />
+</Solution>
